@@ -1,0 +1,13 @@
+SCR_AIGroup : "{7DE3C385550AAB41}Prefabs/Groups/HTC/Group_HTC_HQ.et" {
+ ID "0000000000000001"
+ components {
+  SCR_EditableGroupComponent "{50D291F6C83FA532}" {
+   m_UIInfo SCR_EditableGroupUIInfo "{5298E609432D192D}" {
+    Name "#THF-Groups_ZargabadMilitiaHQ"
+   }
+  }
+ }
+ m_aUnitPrefabSlots {
+  "{74798093F097A4B9}Prefabs/Characters/Factions/HTC/Militia/Character_HTC_Militia_Commander.et" "{1B07EE012AD198CC}Prefabs/Characters/Factions/HTC/Militia/Character_HTC_Militia_Deputy.et"
+ }
+}

@@ -106,6 +106,83 @@ StringTable {
    Author "siwi1"
    LastChanged "siwi1"
   }
+  CustomStringTableItem "{6B09F5AC0BCD3120}" {
+   Id "THF-Characters_Militia_AAT"
+   Target_en_us "Militia (Assistant RPG Gunner)"
+   Modified 1795814828
+   Author "siwi1"
+   LastChanged "siwi1"
+  }
+  CustomStringTableItem "{6B09F5AC841F4239}" {
+   Id "THF-Characters_Militia_AMG"
+   Target_en_us "Militia (Assistant Machine Gunner)"
+   Modified 1795814828
+   Author "siwi1"
+   LastChanged "siwi1"
+  }
+  CustomStringTableItem "{6B09F5AC18A4084B}" {
+   Id "THF-Characters_Militia_AT"
+   Target_en_us "Militia (RPG Gunner)"
+   Modified 1795814828
+   Author "siwi1"
+   LastChanged "siwi1"
+  }
+  CustomStringTableItem "{6B09F5ACDCB6FF90}" {
+   Id "THF-Characters_Militia_Commander"
+   Target_en_us "Militia (Commander)"
+   Modified 1795814828
+   Author "siwi1"
+   LastChanged "siwi1"
+  }
+  CustomStringTableItem "{6B09F5AC7FBC57DB}" {
+   Id "THF-Characters_Militia_Deputy"
+   Target_en_us "Militia (Deputy Commander)"
+   Modified 1795814828
+   Author "siwi1"
+   LastChanged "siwi1"
+  }
+  CustomStringTableItem "{6B09F5AC8E092F9B}" {
+   Id "THF-Characters_Militia_Grenadier"
+   Target_en_us "Militia (Grenadier)"
+   Modified 1795814828
+   Author "siwi1"
+   LastChanged "siwi1"
+  }
+  CustomStringTableItem "{6B09F5AC7DAF72EC}" {
+   Id "THF-Characters_Militia_Marksman"
+   Target_en_us "Militia (Marksman)"
+   Modified 1795814828
+   Author "siwi1"
+   LastChanged "siwi1"
+  }
+  CustomStringTableItem "{6B09F5AC0752023D}" {
+   Id "THF-Characters_Militia_MG"
+   Target_en_us "Militia (Machine Gunner)"
+   Modified 1795814828
+   Author "siwi1"
+   LastChanged "siwi1"
+  }
+  CustomStringTableItem "{6B09F5ACC943538C}" {
+   Id "THF-Characters_Militia_Rifleman"
+   Target_en_us "Militia (Rifleman)"
+   Modified 1795814828
+   Author "siwi1"
+   LastChanged "siwi1"
+  }
+  CustomStringTableItem "{6B09F5ACC464E83C}" {
+   Id "THF-Characters_Militia_RiflemanAT"
+   Target_en_us "Militia (Rifleman AT)"
+   Modified 1795814828
+   Author "siwi1"
+   LastChanged "siwi1"
+  }
+  CustomStringTableItem "{6B09F5ACC0ABAA9F}" {
+   Id "THF-Characters_Militia_SL"
+   Target_en_us "Militia (Squad Leader)"
+   Modified 1795814828
+   Author "siwi1"
+   LastChanged "siwi1"
+  }
   CustomStringTableItem "{697736E7211ED2FC}" {
    Id "THF-Characters_Mukhabarat"
    Target_en_us "Mukhabarat Officer"
@@ -306,6 +383,20 @@ StringTable {
    Id "THF-Groups_TowOperators"
    Target_en_us "TOW Operators"
    Modified 1769777878
+   Author "siwi1"
+   LastChanged "siwi1"
+  }
+  CustomStringTableItem "{6B09F5AC4A377343}" {
+   Id "THF-Groups_ZargabadMilitia"
+   Target_en_us "Zargabad Militia"
+   Modified 1795814828
+   Author "siwi1"
+   LastChanged "siwi1"
+  }
+  CustomStringTableItem "{6B09F5ACBF9E20C2}" {
+   Id "THF-Groups_ZargabadMilitiaHQ"
+   Target_en_us "Zargabad Militia HQ"
+   Modified 1795814828
    Author "siwi1"
    LastChanged "siwi1"
   }
