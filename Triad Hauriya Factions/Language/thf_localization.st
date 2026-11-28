@@ -267,6 +267,13 @@ StringTable {
    Author "siwi1"
    LastChanged "siwi1"
   }
+  CustomStringTableItem "{6B0A1CF2DE885C7F}" {
+   Id "THF-Characters_Qaid"
+   Target_en_us "Qaid"
+   Modified 1795824882
+   Author "siwi1"
+   LastChanged "siwi1"
+  }
   CustomStringTableItem "{6973312E30327E2D}" {
    Id "THF-Characters_Rifleman"
    Target_en_us "Rifleman"

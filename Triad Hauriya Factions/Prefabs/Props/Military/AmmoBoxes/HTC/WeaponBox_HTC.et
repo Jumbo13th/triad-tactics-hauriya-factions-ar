@@ -135,6 +135,54 @@ GenericEntity : "{5C9A089F424D8001}Prefabs/Props/Military/AmmoBoxes/US/Equipment
      }
      NumSlots 6
     }
+    MultiSlotConfiguration "{9EBEFFBFD95C1E22}" {
+     SlotTemplate InventoryStorageSlot Rifle_AKMN {
+      Prefab "{14D6297150EDACCF}Prefabs/Weapons/Rifles/AKM/Rifle_AKMN.et"
+     }
+     NumSlots 10
+    }
+    MultiSlotConfiguration "{C24A34AB5A7C9BEE}" {
+     SlotTemplate InventoryStorageSlot Rifle_AKMN_GP25 {
+      Prefab "{8CFEE770D8AD8F5F}Prefabs/Weapons/Rifles/AKM/Rifle_AKMN_GP25.et"
+     }
+     NumSlots 2
+    }
+    MultiSlotConfiguration "{9CCC1F1EF71B622F}" {
+     SlotTemplate InventoryStorageSlot BC_RPD {
+      Prefab "{102AC2A328B1229E}Prefabs/Weapons/MachineGuns/RPD/BC_RPD.et"
+     }
+     NumSlots 2
+    }
+    MultiSlotConfiguration "{625B4FAB6682FCAB}" {
+     SlotTemplate InventoryStorageSlot Rifle_SVD_PSO {
+      Prefab "{6415B7923DE28C1B}Prefabs/Weapons/Rifles/SVD/Rifle_SVD_PSO.et"
+     }
+     NumSlots 2
+    }
+    MultiSlotConfiguration "{D2D696D3A5CC5CD7}" {
+     SlotTemplate InventoryStorageSlot Rifle_L1A1_SLR_Wood {
+      Prefab "{71208ECAD0FC24BA}Prefabs/Weapons/Rifles/L1A1_SLR/Rifle_L1A1_SLR_Wood.et"
+     }
+     NumSlots 2
+    }
+    MultiSlotConfiguration "{C8D5970474A084B7}" {
+     SlotTemplate InventoryStorageSlot Rifle_L1A1_SLR_Laminate {
+      Prefab "{C5FE01160007C6B4}Prefabs/Weapons/Rifles/L1A1_SLR/Rifle_L1A1_SLR_Laminate.et"
+     }
+     NumSlots 2
+    }
+    MultiSlotConfiguration "{0367D44AE6679529}" {
+     SlotTemplate InventoryStorageSlot Rifle_L1A1_SLR_Plastic {
+      Prefab "{CF576C0ED8E27F8C}Prefabs/Weapons/Rifles/L1A1_SLR/Rifle_L1A1_SLR_Plastic.et"
+     }
+     NumSlots 2
+    }
+    MultiSlotConfiguration "{0C04016A0D8D87F9}" {
+     SlotTemplate InventoryStorageSlot Rifle_G3_PSG1_Scoped_20Rnd {
+      Prefab "{E661DC8561F82E7A}Prefabs/Weapons/Rifles/PSG1/Rifle_G3_PSG1_Scoped_20Rnd.et"
+     }
+     NumSlots 2
+    }
    }
   }
   ActionsManagerComponent "{5476B36C403D4CC0}" {

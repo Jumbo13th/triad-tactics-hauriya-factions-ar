@@ -123,6 +123,60 @@ GenericEntity : "{2C303FA30DF3D73F}Prefabs/Props/Military/AmmoBoxes/US/Equipment
      }
      NumSlots 10
     }
+    MultiSlotConfiguration "{1926A4D19A0C552C}" {
+     SlotTemplate InventoryStorageSlot Magazine_762x39_AK_30rnd_Ball {
+      Prefab "{D8125552E67B5C76}Prefabs/Weapons/Magazines/AKM/Magazine_762x39_AK_30rnd_Ball.et"
+     }
+     NumSlots 60
+    }
+    MultiSlotConfiguration "{53E0B12D5A177B0B}" {
+     SlotTemplate InventoryStorageSlot Magazine_762x39_AK_30rnd_Tracer {
+      Prefab "{78CE75250B33F818}Prefabs/Weapons/Magazines/AKM/Magazine_762x39_AK_30rnd_Tracer.et"
+     }
+     NumSlots 20
+    }
+    MultiSlotConfiguration "{9D88286608F9E160}" {
+     SlotTemplate InventoryStorageSlot Ammo_Grenade_HE_VOG25 {
+      Prefab "{262F0D09C4130826}Prefabs/Weapons/Ammo/Ammo_Grenade_HE_VOG25.et"
+     }
+     NumSlots 20
+    }
+    MultiSlotConfiguration "{AA4BBCD2AEA9E8D1}" {
+     SlotTemplate InventoryStorageSlot BC_Drum_762x39_RPD_100rnd_Mixed {
+      Prefab "{B9006AD5B5EDF4C1}Prefabs/Weapons/Magazines/BC_Drum_762x39_RPD_100rnd_Mixed.et"
+     }
+     NumSlots 10
+    }
+    MultiSlotConfiguration "{67F3200AC7F986B9}" {
+     SlotTemplate InventoryStorageSlot BC_Drum_762x39_RPD_100rnd_Tracers {
+      Prefab "{18798C286AA01B86}Prefabs/Weapons/Magazines/BC_Drum_762x39_RPD_100rnd_Tracers.et"
+     }
+     NumSlots 5
+    }
+    MultiSlotConfiguration "{B680F7B2A38B8C45}" {
+     SlotTemplate InventoryStorageSlot Magazine_762x51_FAL_Commonwealth_20rnd_Ball {
+      Prefab "{68CFC7B6DE0CC75F}Prefabs/Weapons/Magazines/Magazine_762x51_FAL_Commonwealth_20rnd_Ball.et"
+     }
+     NumSlots 20
+    }
+    MultiSlotConfiguration "{02DBE6622A4C0D79}" {
+     SlotTemplate InventoryStorageSlot Magazine_762x51_FAL_Commonwealth_20rnd_Tracer {
+      Prefab "{1F32D9DE309EF634}Prefabs/Weapons/Magazines/Magazine_762x51_FAL_Commonwealth_20rnd_Tracer.et"
+     }
+     NumSlots 10
+    }
+    MultiSlotConfiguration "{3934A58ABBAB79A2}" {
+     SlotTemplate InventoryStorageSlot Magazine_762x54_SVD_10rnd_Sniper {
+      Prefab "{9CCB46C6EE632C1A}Prefabs/Weapons/Magazines/Magazine_762x54_SVD_10rnd_Sniper.et"
+     }
+     NumSlots 20
+    }
+    MultiSlotConfiguration "{7BE59D5122C5B0F4}" {
+     SlotTemplate InventoryStorageSlot Magazine_762x54_SVD_10rnd_Tracer {
+      Prefab "{4A3649DFF8A3F0E3}Prefabs/Weapons/Magazines/Magazine_762x54_SVD_10rnd_Tracer.et"
+     }
+     NumSlots 10
+    }
    }
   }
   ActionsManagerComponent "{5476B36C403D4CC0}" {

@@ -129,6 +129,12 @@ GenericEntity : "{8C7C140EEB0ECF36}Prefabs/Props/Military/AmmoBoxes/USSR/Equipme
      }
      NumSlots 2
     }
+    MultiSlotConfiguration "{68B9716EB08C3A5A}" {
+     SlotTemplate InventoryStorageSlot Rifle_AKS74U {
+      Prefab "{BFEA719491610A45}Prefabs/Weapons/Rifles/AKS74U/Rifle_AKS74U.et"
+     }
+     NumSlots 2
+    }
    }
   }
   ActionsManagerComponent "{5476B36C403D4CC0}" {

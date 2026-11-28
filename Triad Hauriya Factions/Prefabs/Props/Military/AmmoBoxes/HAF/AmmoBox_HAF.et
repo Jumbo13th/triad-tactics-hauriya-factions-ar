@@ -165,6 +165,18 @@ GenericEntity : "{A48EDE9CBA71B5A3}Prefabs/Props/Military/AmmoBoxes/USSR/Equipme
      }
      NumSlots 20
     }
+    MultiSlotConfiguration "{022609A3CD0FD037}" {
+     SlotTemplate InventoryStorageSlot Magazine_545x39_AK_30rnd_Ball {
+      Prefab "{BBB50A815A2F916B}Prefabs/Weapons/Magazines/Magazine_545x39_AK_30rnd_Ball.et"
+     }
+     NumSlots 20
+    }
+    MultiSlotConfiguration "{9EE59F9F57023839}" {
+     SlotTemplate InventoryStorageSlot Magazine_545x39_AK_30rnd_Tracer {
+      Prefab "{E5912E45754CD421}Prefabs/Weapons/Magazines/Magazine_545x39_AK_30rnd_Tracer.et"
+     }
+     NumSlots 10
+    }
    }
   }
   ActionsManagerComponent "{5476B36C403D4CC0}" {
