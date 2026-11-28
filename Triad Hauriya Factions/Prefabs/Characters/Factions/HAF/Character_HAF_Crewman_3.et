@@ -1,0 +1,29 @@
+SCR_ChimeraCharacter : "{31CAE9DB2B0A8B20}Prefabs/Characters/Factions/HAF/Character_HAF_Crewman.et" {
+ ID "520EC961A090B1EE"
+ components {
+  SCR_CharacterIdentityComponent "{5584CBC63E092DBC}" {
+   Identity Identity "{5584CBC6363C648B}" {
+    VisualIdentity VisualIdentity "{56E6D9456009D1C4}" {
+     Head "{3E64590F4942CC15}Prefabs/Characters/Heads/Head_White_09_Libyan.et"
+    }
+   }
+  }
+  BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
+   Slots {
+    LoadoutSlotInfo Jacket {
+     Prefab "{86BBBEFE6A2F7B5A}Prefabs/Characters/Uniforms/Jacket_US_BDU_rolledup_TigerStripe.et"
+    }
+   }
+  }
+  SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
+   InitialInventoryItems {
+    ItemsInitConfigurationItem "{6973312EFC70F102}" {
+     TargetStorage "Jacket/Jacket_US_BDU_rolledup_TigerStripe.et"
+    }
+    ItemsInitConfigurationItem "{6974BB09E65A18D7}" {
+     TargetStorage "Jacket/Jacket_US_BDU_rolledup_TigerStripe.et"
+    }
+   }
+  }
+ }
+}

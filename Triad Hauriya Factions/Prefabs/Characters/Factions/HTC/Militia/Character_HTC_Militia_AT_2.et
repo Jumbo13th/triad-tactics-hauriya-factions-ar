@@ -1,0 +1,22 @@
+SCR_ChimeraCharacter : "{825205CE70EC6C88}Prefabs/Characters/Factions/HTC/Militia/Character_HTC_Militia_AT.et" {
+ ID "520EC961A090B1EE"
+ components {
+  SCR_CharacterIdentityComponent "{5584CBC63E092DBC}" {
+   Identity Identity "{5584CBC6363C648B}" {
+    VisualIdentity VisualIdentity "{56E6D9456009D1C4}" {
+     Head "{C2BC88C77F2798F7}Prefabs/Characters/Heads/Head_White_03_Libyan.et"
+    }
+   }
+  }
+  BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
+   Slots {
+    LoadoutSlotInfo Hat {
+     Prefab "{0031CC5BA6D281C9}Prefabs/Characters/HeadGear/Hat_Patrol_US_01/Hat_Patrol_US_DCU.et"
+    }
+    LoadoutSlotInfo Jacket {
+     Prefab "{851A2472F2FA5295}Prefabs/Characters/Uniforms/Jacket_US_DCU_rolledup.et"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,13 @@
+SCR_AIGroup : "{F48385848F623861}Prefabs/Groups/HAF/Group_HAF_RifleSquad.et" {
+ ID "0000000000000001"
+ components {
+  SCR_EditableGroupComponent "{50D291F6C83FA532}" {
+   m_UIInfo SCR_EditableGroupUIInfo "{5298E609432D192D}" {
+    Name "#THF-Groups_VehicleCrew"
+   }
+  }
+ }
+ m_aUnitPrefabSlots {
+  "{391089C5636F0016}Prefabs/Characters/Factions/HAF/Character_HAF_CrewCommander.et" "{31CAE9DB2B0A8B20}Prefabs/Characters/Factions/HAF/Character_HAF_Crewman.et" "{57FFDD578924C893}Prefabs/Characters/Factions/HAF/Character_HAF_Crewman_2.et" "{D1F2E8FC51D57B52}Prefabs/Characters/Factions/HAF/Character_HAF_Crewman_3.et"
+ }
+}

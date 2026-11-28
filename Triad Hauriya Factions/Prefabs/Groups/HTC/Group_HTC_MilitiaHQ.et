@@ -8,6 +8,6 @@ SCR_AIGroup : "{7DE3C385550AAB41}Prefabs/Groups/HTC/Group_HTC_HQ.et" {
   }
  }
  m_aUnitPrefabSlots {
-  "{74798093F097A4B9}Prefabs/Characters/Factions/HTC/Militia/Character_HTC_Militia_Commander.et" "{1B07EE012AD198CC}Prefabs/Characters/Factions/HTC/Militia/Character_HTC_Militia_Deputy.et"
+  "{74798093F097A4B9}Prefabs/Characters/Factions/HTC/Militia/Character_HTC_Militia_Commander.et" "{1B07EE012AD198CC}Prefabs/Characters/Factions/HTC/Militia/Character_HTC_Militia_Deputy.et" "{DB025F1FD4A5A417}Prefabs/Characters/Factions/HTC/Militia/Character_HTC_Militia_RadioOperator.et"
  }
 }

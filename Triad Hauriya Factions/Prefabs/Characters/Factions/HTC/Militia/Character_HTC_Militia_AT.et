@@ -28,7 +28,7 @@ SCR_ChimeraCharacter : "{ED1BD35F12D5BCB9}Prefabs/Characters/Factions/HTC/Militi
      Prefab "{6FEB0D9130EC400E}Prefabs/Characters/HeadGear/Hat_FlatCap_01/Hat_FlatCap_01_lightgrey.et"
     }
     LoadoutSlotInfo Jacket {
-     Prefab "{27162F1F6EE6581A}Prefabs/Characters/Uniforms/Jacket_Denim_01/Jacket_Denim_01_brownShirt.et"
+     Prefab "{75C371D1002B99FC}Prefabs/Characters/Uniforms/ACU_t-shirt/ACU_t-shirt_base.et"
     }
     LoadoutSlotInfo Pants {
      Prefab "{E5BE6AD5A2955467}Prefabs/Characters/Uniforms/Pants_US_DBDU.et"
@@ -50,7 +50,7 @@ SCR_ChimeraCharacter : "{ED1BD35F12D5BCB9}Prefabs/Characters/Factions/HTC/Militi
      TargetStorage "Pants/Pants_US_DBDU.et"
     }
     ItemsInitConfigurationItem "{697736F1FE4C8001}" {
-     TargetStorage "Jacket/Jacket_Denim_01_brownShirt.et"
+     TargetStorage "Pants/Pants_US_DBDU.et"
     }
     ItemsInitConfigurationItem "{6B09F5AC8653BA51}" {
      TargetStorage "Pants/Pants_US_DBDU.et"
@@ -77,6 +77,12 @@ SCR_ChimeraCharacter : "{ED1BD35F12D5BCB9}Prefabs/Characters/Factions/HTC/Militi
      TargetStorage "Back/Backpack_IIFS_FieldPack.et"
      PrefabsToSpawn {
       "{FBBF84E3B447D822}Prefabs/Weapons/Ammo/RPG/RHS_AmmoRocket_PG7VL.et" "{4A3B196E4EA820E9}Prefabs/Weapons/Ammo/RPG/RHS_AmmoRocket_OG7V.et"
+     }
+    }
+    ItemsInitConfigurationItem "{6B0A0E27F7B04773}" {
+     TargetStorage "Back/Backpack_IIFS_FieldPack.et"
+     PrefabsToSpawn {
+      "{D8125552E67B5C76}Prefabs/Weapons/Magazines/AKM/Magazine_762x39_AK_30rnd_Ball.et" "{D8125552E67B5C76}Prefabs/Weapons/Magazines/AKM/Magazine_762x39_AK_30rnd_Ball.et" "{D8125552E67B5C76}Prefabs/Weapons/Magazines/AKM/Magazine_762x39_AK_30rnd_Ball.et" "{78CE75250B33F818}Prefabs/Weapons/Magazines/AKM/Magazine_762x39_AK_30rnd_Tracer.et"
      }
     }
    }

@@ -1,0 +1,18 @@
+SCR_ChimeraCharacter : "{31CAE9DB2B0A8B20}Prefabs/Characters/Factions/HAF/Character_HAF_Crewman.et" {
+ ID "520EC961A090B1EE"
+ components {
+  SCR_CharacterIdentityComponent "{5584CBC63E092DBC}" {
+   Identity Identity "{5584CBC6363C648B}" {
+    VisualIdentity VisualIdentity "{56E6D9456009D1C4}" {
+     Head "{BCD0E02364153286}Prefabs/Characters/Heads/Head_White_06_Libyan.et"
+    }
+   }
+  }
+  BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
+   Slots {
+    LoadoutSlotInfo Hat {
+    }
+   }
+  }
+ }
+}

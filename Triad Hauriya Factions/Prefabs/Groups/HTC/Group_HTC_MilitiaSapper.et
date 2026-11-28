@@ -1,0 +1,13 @@
+SCR_AIGroup : "{04281E87CF471DE2}Prefabs/Groups/HTC/Group_HTC_RifleSquad.et" {
+ ID "0000000000000001"
+ components {
+  SCR_EditableGroupComponent "{50D291F6C83FA532}" {
+   m_UIInfo SCR_EditableGroupUIInfo "{5298E609432D192D}" {
+    Name "#THF-Groups_ZargabadMilitiaSapper"
+   }
+  }
+ }
+ m_aUnitPrefabSlots {
+  "{974E7BDB1AB92B8A}Prefabs/Characters/Factions/HTC/Militia/Character_HTC_Militia_SL.et" "{676F5C90EE56CD53}Prefabs/Characters/Factions/HTC/Militia/Character_HTC_Militia_Sapper.et" "{04BAAA1DFDFBA50E}Prefabs/Characters/Factions/HTC/Militia/Character_HTC_Militia_Sapper_2.et" "{9A19DB7D88892F7D}Prefabs/Characters/Factions/HTC/Militia/Character_HTC_Militia_Grenadier.et" "{2914D4DFFA85C905}Prefabs/Characters/Factions/HTC/Militia/Character_HTC_Militia_Autorifleman.et" "{2C857313468451B0}Prefabs/Characters/Factions/HTC/Militia/Character_HTC_Militia_AsstAutorifleman.et" "{816454D838F7E241}Prefabs/Characters/Factions/HTC/Militia/Character_HTC_Militia_RiflemanAT.et" "{92DB6096C992ED83}Prefabs/Characters/Factions/HTC/Militia/Character_HTC_Militia_RiflemanAT_2.et"
+ }
+}

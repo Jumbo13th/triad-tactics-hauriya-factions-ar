@@ -1,0 +1,13 @@
+SCR_AIGroup : "{04281E87CF471DE2}Prefabs/Groups/HTC/Group_HTC_RifleSquad.et" {
+ ID "0000000000000001"
+ components {
+  SCR_EditableGroupComponent "{50D291F6C83FA532}" {
+   m_UIInfo SCR_EditableGroupUIInfo "{5298E609432D192D}" {
+    Name "#THF-Groups_ZargabadMilitiaSniper"
+   }
+  }
+ }
+ m_aUnitPrefabSlots {
+  "{5B0B0C39655D3B31}Prefabs/Characters/Factions/HTC/Militia/Character_HTC_Militia_Spotter.et" "{B40F173199A3D436}Prefabs/Characters/Factions/HTC/Militia/Character_HTC_Militia_Sniper.et" "{13A9F9929883D2E1}Prefabs/Characters/Factions/HTC/Militia/Character_HTC_Militia_Sniper_2.et" "{485AD0A13B1044A4}Prefabs/Characters/Factions/HTC/Militia/Character_HTC_Militia_Marksman.et" "{ED9D93F973907EE8}Prefabs/Characters/Factions/HTC/Militia/Character_HTC_Militia_GrenadierAK.et" "{09345F7DD0007C63}Prefabs/Characters/Factions/HTC/Militia/Character_HTC_Militia_Rifleman.et"
+ }
+}
