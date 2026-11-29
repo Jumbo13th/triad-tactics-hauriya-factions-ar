@@ -10,9 +10,9 @@ SCR_ChimeraCharacter : "{C8494AE673FE87FA}Prefabs/Characters/Factions/HAF/Charac
   }
   SCR_EditableCharacterComponent "{520EA1D2F659C85C}" {
    m_UIInfo SCR_EditableEntityUIInfo "{5298E609432D192D}" {
-    Name "#THF-Characters_Istishhadi"
+    Name "#THF-Characters_Rifleman"
     m_aAuthoredLabels {
-     ENTITYTYPE_CHARACTER ROLE_SAPPER TRAIT_EXPLOSIVE FACTION_HAF
+     ENTITYTYPE_CHARACTER ROLE_RIFLEMAN FACTION_HAF
     }
    }
   }
@@ -30,9 +30,6 @@ SCR_ChimeraCharacter : "{C8494AE673FE87FA}Prefabs/Characters/Factions/HAF/Charac
     LoadoutSlotInfo Back {
      Prefab ""
     }
-    LoadoutSlotInfo Vest {
-     Prefab "{E4A4EFF0A9762869}Prefabs/Characters/Vests/Vest_Lifchik/Vest_Lifchik_DMS.et"
-    }
    }
   }
   SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
@@ -41,9 +38,15 @@ SCR_ChimeraCharacter : "{C8494AE673FE87FA}Prefabs/Characters/Factions/HAF/Charac
      TargetStorage "Jacket/Jacket_ShirtLong_1.et"
     }
     ItemsInitConfigurationItem "{6B0A13D4380BF65E}" {
-     TargetStorage "Vest/Vest_Lifchik_DMS.et"
+     TargetStorage "Vest/Vest_ALICE_rifleman_soviet_mixed.et/MagPouch/Pouch_Soviet_30rnd_AK74.et"
      PrefabsToSpawn {
-      "{E039E897BD5A339E}Prefabs/Weapons/Magazines/AK/BC_Magazine_762x39_AK_30rnd_Ball.et" "{E039E897BD5A339E}Prefabs/Weapons/Magazines/AK/BC_Magazine_762x39_AK_30rnd_Ball.et" "{E039E897BD5A339E}Prefabs/Weapons/Magazines/AK/BC_Magazine_762x39_AK_30rnd_Ball.et" "{E039E897BD5A339E}Prefabs/Weapons/Magazines/AK/BC_Magazine_762x39_AK_30rnd_Ball.et" "{E039E897BD5A339E}Prefabs/Weapons/Magazines/AK/BC_Magazine_762x39_AK_30rnd_Ball.et" "{D7D38B4E269417F8}Prefabs/Weapons/Magazines/AK/BC_Magazine_762x39_AK_30rnd_Tracer.et" "{97064F8597F2D7BF}Prefabs/Weapons/Explosives/DemoBlock_TSh400g/DemoBlock_TSh400g.et" "{97064F8597F2D7BF}Prefabs/Weapons/Explosives/DemoBlock_TSh400g/DemoBlock_TSh400g.et" "{CE0AF733722B3978}Prefabs/Items/Equipment/Detonators/BlastingMachine_M34/BlastingMachine_M34.et"
+      "{E039E897BD5A339E}Prefabs/Weapons/Magazines/AK/BC_Magazine_762x39_AK_30rnd_Ball.et" "{E039E897BD5A339E}Prefabs/Weapons/Magazines/AK/BC_Magazine_762x39_AK_30rnd_Ball.et" "{E039E897BD5A339E}Prefabs/Weapons/Magazines/AK/BC_Magazine_762x39_AK_30rnd_Ball.et"
+     }
+    }
+    ItemsInitConfigurationItem "{6B0C2794775C58E1}" {
+     TargetStorage "Vest/Vest_ALICE_rifleman_soviet_mixed.et/Buttpack/Vest_ALICE_buttpack_no_US.et"
+     PrefabsToSpawn {
+      "{E039E897BD5A339E}Prefabs/Weapons/Magazines/AK/BC_Magazine_762x39_AK_30rnd_Ball.et" "{E039E897BD5A339E}Prefabs/Weapons/Magazines/AK/BC_Magazine_762x39_AK_30rnd_Ball.et" "{D7D38B4E269417F8}Prefabs/Weapons/Magazines/AK/BC_Magazine_762x39_AK_30rnd_Tracer.et"
      }
     }
    }

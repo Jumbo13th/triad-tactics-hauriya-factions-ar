@@ -22,7 +22,7 @@ SCR_ChimeraCharacter : "{00A961D174C29C85}Prefabs/Characters/Factions/HAF/Charac
   BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
    Slots {
     LoadoutSlotInfo Hat {
-     Prefab "{D6B1ACA46036E9CE}Prefabs/Characters/HeadGear/Helmet_TSh4_01/Helmet_TSh4_01_open.et"
+     Prefab "{8DC89F0D7FDC7EC7}Prefabs/Characters/HeadGear/Headgear_TSh4/THF_Helmet_tsh4_balaclava_blk.et"
     }
     LoadoutSlotInfo Back {
      Prefab ""

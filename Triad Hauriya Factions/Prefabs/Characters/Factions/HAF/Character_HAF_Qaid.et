@@ -83,6 +83,12 @@ SCR_ChimeraCharacter : "{C8494AE673FE87FA}Prefabs/Characters/Factions/HAF/Charac
       "{BBB50A815A2F916B}Prefabs/Weapons/Magazines/Magazine_545x39_AK_30rnd_Ball.et" "{BBB50A815A2F916B}Prefabs/Weapons/Magazines/Magazine_545x39_AK_30rnd_Ball.et"
      }
     }
+    ItemsInitConfigurationItem "{CE536F7274149350}" {
+     TargetStorage "Jacket/THF_ChilabaFull_Black.et"
+     PrefabsToSpawn {
+      "{6E35D94130954509}Prefabs/Items/Equipment/Accessories/ETool_ALICE/ETool_ALICE_FreeRoamBuilding_Gadget.et"
+     }
+    }
    }
   }
  }

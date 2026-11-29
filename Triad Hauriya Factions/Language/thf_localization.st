@@ -85,6 +85,13 @@ StringTable {
    Author "siwi1"
    LastChanged "siwi1"
   }
+  CustomStringTableItem "{6B0AC270CFD13AD2}" {
+   Id "THF-Characters_CoPilot"
+   Target_en_us "Co-pilot"
+   Modified 1795867248
+   Author "siwi1"
+   LastChanged "siwi1"
+  }
   CustomStringTableItem "{6B0A13D44E72DB8A}" {
    Id "THF-Characters_CrewCommander"
    Target_en_us "Crew Commander"
@@ -253,6 +260,13 @@ StringTable {
    Author "siwi1"
    LastChanged "siwi1"
   }
+  CustomStringTableItem "{6B0AC270CC20F369}" {
+   Id "THF-Characters_Pilot"
+   Target_en_us "Pilot"
+   Modified 1795867248
+   Author "siwi1"
+   LastChanged "siwi1"
+  }
   CustomStringTableItem "{6974BB2DB4D87EB9}" {
    Id "THF-Characters_PL"
    Target_en_us "Platoon Leader"
@@ -411,6 +425,13 @@ StringTable {
    Id "THF-Groups_Commandos"
    Target_en_us "Commandos"
    Modified 1769511547
+   Author "siwi1"
+   LastChanged "siwi1"
+  }
+  CustomStringTableItem "{6B0AC27094871146}" {
+   Id "THF-Groups_HelicopterCrew"
+   Target_en_us "Helicopter Crew"
+   Modified 1795867248
    Author "siwi1"
    LastChanged "siwi1"
   }
